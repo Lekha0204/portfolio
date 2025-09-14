@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" type="image/png" href="assets/favicon.jpg" />
+
+    <title>Sai Sri Lekha | Portfolio</title>
+    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
+    <meta name="keywords" content="lekha0204, Sai Sri Lekha, AI Engineer" />
+    <!-- Todo: improve your SEO by adding a small description of you -->
+    <meta name="description" content="Sai Sri Lekha | AI Engineer" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="styles.scss" />
+    <script
+      defer
+      src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"
+    ></script>
+
+  </head>
+
+  <body>
+    <!-- **** Navigation Section **** -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#top" class="nav-logo">Sai Sri Lekha</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div id="top"></div>
+    <!-- **** Hero Section **** -->
+    <section id="hero" class="jumbotron">
+      <div class="container">
+        <h1 class="hero-title load-hidden">
+          Hi, my name is <span class="text-color-main">Sai Sri Lekha</span>
+          <br />
+          I'm the AI and Software Developer.
+        </h1>
+        <p class="hero-cta load-hidden">
+          <a rel="noreferrer" class="cta-btn cta-btn--hero" href="#about">Know more</a>
+        </p>
+      </div>
+    </section>
+    <!-- /END Hero Section -->
+
+    <!-- **** About Section **** -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title load-hidden">About me</h2>
+        <div class="row about-wrapper">
+          <div class="col-md-6 col-sm-12">
+            <div class="about-wrapper__image load-hidden">
+              <img
+                alt="Profile Image"
+                class="img-fluid rounded shadow-lg"
+                height="auto"
+                width="300px"
+                src="assets/profile.jpg"
+                alt="Profile Image"
+              />
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-12">
+            <div class="about-wrapper__info load-hidden">
+              <p class="about-wrapper__info-text">
+                I’m <strong>Kalavagunta Sai Sri Lekha</strong>, an aspiring AI engineer and software developer passionate about building intelligent, impactful systems.  
+                My goal is to combine <strong>AI, Machine Learning, and Data Science</strong> to create solutions that bridge technology and people.  
+                Motivated by curiosity and problem-solving, I enjoy working on projects that challenge me to grow.  
+              </p>              </p>
+              <p class="about-wrapper__info-text">
+                <strong>Interests:</strong> AI, Automations, System Design
+                <br>
+                <strong>Hobbies:</strong> Reading novels, exploring new tools  
+              </p>
+              <span class="d-flex mt-3">
+                <a
+                  rel="noreferrer"
+                  target="_blank"
+                  class="cta-btn cta-btn--resume"
+                  href="assets/resume.pdf"
+                >
+                  View Resume
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END About Section -->
+
+    <!-- **** Education Section **** -->
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title dark-blue-text">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item left load-hidden"">
+            <div class="timeline-content">
+              <h3>BS Degree in Data Science</h3>
+              <span class="timeline-date">2023 - 2027</span>
+              <p>Indian Institute Of Technology, Madras<br>CGPA: 8.3/10</p>
+            </div>
+          </div>
+          <div class="timeline-item right load-hidden">
+            <div class="timeline-content">
+              <h3>B.Tech in Artificial Intelligence</h3>
+              <span class="timeline-date">2023 - 2027</span>
+              <p>Anurag University, Hyderabad<br>CGPA: 9.3/10</p>
+            </div>
+          </div>
+          <div class="timeline-item left load-hidden">
+            <div class="timeline-content">
+              <h3>Pre University Course (Equivalent to +2)</h3>
+              <span class="timeline-date">2021 - 2023</span>
+              <p>Rajiv Gandhi University Of Knowledge and Technologies <br> (IIIT Basar)<br>CGPA: 9.25/10</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- /END Education Section -->
+
+    <!-- **** Projects Section **** -->
+    <section id="projects">
+      <div class="container">
+        <div class="project-wrapper">
+          <h2 class="section-title dark-blue-text">Projects</h2>
+
+          <!-- Notice: each .row is a project -->
+
+          <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">AUAutoScrape | Student Result Scraper</h3>
+              <div>
+                <ul class="mb-4">
+                  <li>Automated result scraping for Anurag University using Flask and Selenium.</li>
+                  <li>Supported bulk roll input, Excel export, and multithreaded background scraping.</li>
+                  <li>Enabled batch result downloads for 200+ students, reducing 10+ hours of manual workload for faculty and student bodies.</li>
+                </ul>
+                <ul class="tech-stack">
+                  <li>Flask</li>
+                  <li>Selenium</li>
+                  <li>Python</li>
+                  <li>Pandas</li>
+                  <li>Excel</li>
+                  <li>Multi-Threading</li>
+                  <li>HTML, CSS, JS</li>
+                </ul>
+              </div>
+              <!-- <a
+                rel="noreferrer"
+                target="_blank"
+                class="cta-btn cta-btn--hero"
+                href="#!"
+              >
+                See Live
+              </a> -->
+              <a
+                rel="noreferrer"
+                target="_blank"
+                class="cta-btn cta-btn--hero"
+                href="https://github.com/Lekha0204/AUAutoScrape"
+              >
+                Source Code
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="#!" target="_blank">
+                <div
+                  data-tilt
+                  data-tilt-max="4"
+                  data-tilt-glare="true"
+                  data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt"
+                >
+                  <img
+                    alt="AUAutoScrape Project Image"
+                    class="img-fluid"
+                    src="assets/scrape.png"
+                  />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+        <div class="row">
+            <div class="col-lg-4 col-sm-12">
+              <div class="project-wrapper__text load-hidden">
+                <h3 class="project-wrapper__text-title">MoodTunes- Conversational Music Recommendation</h3>
+                <div>
+                  <ul class="mb-4">
+                    <li>Built a chatbot that recommends songs based on user mood using LLMs (Mistral via Ollama).</li>
+                    <li>Integrated Spotify OAuth and extracted mood-based audio features from track data.</li>
+                    <li>Enabled real-time chat using a WebSocket-based backend with FastAPI.</li>
+                  </ul>
+                  <ul class="tech-stack">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>LLMs (Mistral)</li>
+                  <li>Spotify API</li>
+                  <li>WebSockets</li>
+                </ul>
+                </div>
+                <!-- <a
+                  rel="noreferrer"
+                  target="_blank"
+                  class="cta-btn cta-btn--hero"
+                  href="#!"
+                >
+                  See Live
+                </a> -->
+                <a
+                  rel="noreferrer"
+                  target="_blank"
+                  class="cta-btn cta-btn--hero"
+                  href="#!"
+                >
+                  Source Code
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-8 col-sm-12">
+              <div class="project-wrapper__image load-hidden">
+                <a rel="noreferrer" href="#!" target="_blank">
+                  <div
+                    data-tilt
+                    data-tilt-max="4"
+                    data-tilt-glare="true"
+                    data-tilt-max-glare="0.5"
+                    class="thumbnail rounded js-tilt"
+                  >
+                    <img
+                      alt="Project Image"
+                      class="img-fluid"
+                      src="assets/bot.gif"
+                    />
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Notice: each .row is a project -->
+          <div class="row">
+  <div class="col-lg-4 col-sm-12">
+    <div class="project-wrapper__text load-hidden">
+      <h3 class="project-wrapper__text-title">Business Data Management Project – IIT Madras | Capstone Project</h3>
+      <div>
+        <ul class="mb-4">
+          <li>Analyzed business data to uncover trends and optimize performance.</li>
+          <li>Delivered insights through visualizations and reports.</li>
+        </ul>
+        <!-- Optional: Add tech stack if you want -->
+        <!--
+        <ul class="tech-stack">
+          <li>Python</li>
+          <li>Pandas</li>
+          <li>Matplotlib</li>
+          <li>Excel</li>
+          <li>Power BI</li>
+        </ul>
+        -->
+      </div>
+      <a
+        rel="noreferrer"
+        target="_blank"
+        class="cta-btn cta-btn--hero"
+        href="#!"
+      >
+        Source Code
+      </a>
+    </div>
+  </div>
+  <div class="col-lg-8 col-sm-12">
+    <div class="project-wrapper__image load-hidden">
+      <a rel="noreferrer" href="#!" target="_blank">
+        <div
+          data-tilt
+          data-tilt-max="4"
+          data-tilt-glare="true"
+          data-tilt-max-glare="0.5"
+          class="thumbnail rounded js-tilt"
+        >
+          <img
+            alt="Business Data Management Project Image"
+            class="img-fluid"
+            src="assets/report.png"
+          />
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+    </section>
+    <!-- /END Projects Section -->
+
+    <!-- **** Contact Section **** -->
+    <section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-wrapper load-hidden" style="display: flex; flex-wrap: wrap; gap: 2rem;">
+      <div class="contact-left" style="flex:1;">
+        <p class="contact-wrapper__text">
+          Interested in collaborating or want to know more?<br>
+          Feel free to reach out!
+        </p>
+        <div class="contact-links" style="margin-bottom:1.5rem;">
+          <a
+            rel="noreferrer"
+            target="_blank"
+            class="cta-btn cta-btn--resume"
+            href="mailto:saisrilekhakalavagunta@gmail.com"
+          >
+            Email Me
+          </a>
+          <a
+            rel="noreferrer"
+            target="_blank"
+            class="cta-btn cta-btn--resume"
+            href="https://www.linkedin.com/in/k-sai-sri-lekha/"
+          >
+            LinkedIn
+          </a>
+          <a
+            rel="noreferrer"
+            target="_blank"
+            class="cta-btn cta-btn--resume"
+            href="https://github.com/lekha0204"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+      <!-- <div class="contact-right" style="flex:1; min-width:260px;">
+       <h3 style="color:#22223b;">Drop your Message</h3>
+        <form name="submit-to-google-sheet">
+          <input type="text" name="Name" placeholder="Your Name" required>
+          <input type="email" name="Email" placeholder="Your Email" required>
+          <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+        <span id="msg"></span>
+      </div> -->
+    </div>
+  </div>
+</section>
+    <!-- /END Contact Section -->
+
+    <!-- **** Footer Section **** -->
+    <footer class="footer navbar-static-bottom">
+      <div class="container">
+        <a rel="noreferrer" href="#top" class="back-to-top">
+          <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
+        </a>
+        <div class="social-links">
+          <a rel="noreferrer" href="https://leetcode.com/u/Sri_lekhaaaa/" target="_blank" title="LeetCode">
+  <img src="assets/lc icon.png" alt="LeetCode" style="height:24px; width:24px; vertical-align:middle;" />
+</a>
+          <a rel="noreferrer" href="https://www.linkedin.com/in/k-sai-sri-lekha/" target="_blank">
+            <i class="fa fa-linkedin fa-inverse"></i>
+          </a>
+          <a rel="noreferrer" href="#!" target="_blank">
+            <i class="fa fa-github fa-inverse"></i>
+          </a>
+        </div>
+
+        <hr />
+
+      </div>
+    </footer>
+    <!-- /END Footer Section -->
+
+    <script defer type="module" src="index.js"></script>
+  </body>
+</html>

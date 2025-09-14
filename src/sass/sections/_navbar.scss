@@ -1,0 +1,61 @@
+.navbar {
+  background: $secondary-color; // light blue background
+  border-bottom: 1px solid #b3c6e0;
+  padding: 1.5rem 0; // increased padding for height
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+  font-size: 28px;           /* slightly bigger for visibility */
+  font-weight: 800;          /* bolder */
+  font-family: 'Poppins', sans-serif; /* modern clean font */
+  color: hsl(255, 15%, 95%);            /* violet shade to match your theme */
+  text-decoration: none;
+  letter-spacing: 2px;       /* spaced-out for elegance */
+  text-transform: uppercase; /* makes it look professional */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  color: #faf9fb;            /* darker violet on hover */
+  transform: scale(1.05);    /* subtle zoom effect */
+}
+
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+
+    li a {
+      color: #f9f9fa; // dark blue
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px; // larger font
+      transition: color 0.2s;
+    }
+    li a:hover {
+      color: #034643; // orange on hover
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    gap: 1rem;
+    font-size: 1rem;
+  }
+  .navbar .nav-logo {
+    font-size: 1.2rem;
+  }
+}
